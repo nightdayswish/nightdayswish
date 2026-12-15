@@ -11,7 +11,7 @@
  <summary> qbm </summary>
 
 <p align="left">
-  <a href="https://github.com/leafdere">kuro</a> ,
+  <a href="https://github.com/ENDOSKELETONED">kuro</a> ,
   <a href="https://github.com/gereosityscrapes">osity</a> ,
   <a href="https://github.com/tricoIour">summer</a> ,
   <a href="https://github.com/duowithme">four</a> ,
